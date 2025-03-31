@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const Navbar = () => {
   return (
-    <nav className="sticky top-0 z-50 bg-black text-snow px-8 md:px-16 lg:px-24">
+    <nav className="sticky top-0 z-50 bg-burning-orange text-snow px-8 md:px-16 lg:px-24">
       <div className="container py-2 flex justify-between items-center">
         {/* Left: Name */}
         <Link href="/">
@@ -24,7 +24,7 @@ const Navbar = () => {
         </div>
 
         <Link href="/demo" passHref>
-          <button className="transition-all duration-300 ease-in-out bg-green-500 text-snow hover:bg-yellow-400 hover:scale-105 py-2 px-4 rounded-full mr-0">
+          <button className="transition-all duration-300 ease-in-out bg-burning-orange text-snow hover:bg-yellow-400 hover:scale-105 py-2 px-4 rounded-full mr-0">
             Try it out
           </button>
         </Link>
