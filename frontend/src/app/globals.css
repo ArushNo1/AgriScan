@@ -1,9 +1,27 @@
 @import "tailwindcss";
 
 @theme {
-    --cololor-beige: #ffecdf;
-    --color-dark-beige: #f5d1b3;
-    --color-gamboge: #e8a700;
-    --color-snow: #ffffff;
-    --color-burning-orange: #ea7734;
+    --color-brown-4: #534741;
+    --color-brown-3: #7f5029;
+    --color-brown-2: #82503f; 
+    --color-brown-1: #a05c34; 
+    --color-beige: #f9e8d6;
+    --color-dark-beige: #f3c690;
+    --color-orange-1: #efa061;
+    --color-orange-2: #faad18;
+    --color-orange-3: #f37a20;
+    --color-pale-yellow: #f0db80;
+    --color-gray: #9d976f;
+    --color-green-1: #9ec73e;
+    --color-green-2: #67a23e;
+    --color-green-3: #438422;
+    --color-green-4: #507315;
+    --color-green-5: #218c43;
+    --color-gamboge: #f39c12;
 }
+
+:root {
+    --navbar-height: 88px;
+    --screen-height: calc(100vh - var(--navbar-height, 88px)); /* Added fallback for navbar height */
+}
+  
