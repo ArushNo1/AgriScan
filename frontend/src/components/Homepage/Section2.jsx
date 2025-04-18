@@ -4,7 +4,7 @@ import React from "react";
 const Section2 = () => {
   return (
     <div className="bg-beige flex flex-col items-center w-screen h-[var(--screen-height)]">
-      <div className="flex flex-row items-center justify-center py-20 px-20 gap-20">
+      <div className="flex flex-row items-center justify-center py-20 px-20 gap-20 h-full">
         <div className="bg-gray-200 py-4 flex-1 flex flex-col h-full items-center justify-center">
           <h1 className="text-4xl font-bold text-left mx-20">
             Transform Your Farming with Advanced AI Technology
