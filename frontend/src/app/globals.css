@@ -1,24 +1,28 @@
 @import "tailwindcss";
 
 @theme {
-    --color-brown-4: #534741;
-    --color-brown-3: #7f5029;
-    --color-brown-2: #82503f; 
-    --color-brown-1: #a05c34; 
-    --color-beige: #f9e8d6;
-    --color-dark-beige: #f3c690;
-    --color-orange-1: #efa061;
-    --color-orange-2: #faad18;
-    --color-orange-3: #f37a20;
-    --color-pale-yellow: #f0db80;
-    --color-gray: #9d976f;
-    --color-green-1: #9ec73e;
-    --color-green-2: #67a23e;
-    --color-green-3: #438422;
-    --color-green-4: #507315;
-    --color-green-5: #218c43;
-    --color-gamboge: #f39c12;
+    /* Backgrounds */
+    --color-bg-1: #f4f7f0;    /* soft off-white */
+    --color-bg-2: #e1eadd;    /* pale green-gray */
+    --color-bg-3: #fef6e4;    /* warm cream */
+    --color-bg-4: #f4fcef;    /* soft blue */
+
+    /* Text */
+    --color-text-dark: #2e2e2e;
+    --color-text-light: #7a7a7a;
+
+    /* Foreground UI */
+    --color-ui-1: #cadbc0;    /* soft green-gray */
+    --color-ui-2: #a1b89f;    /* muted green */
+    --color-ui-3: #6e8d5f;    /* desaturated olive */
+
+    /* Accent / Branding */
+    --color-accent-1: #4e944f;   /* rich plant green */
+    --color-accent-2: #88c057;   /* brighter green for contrast */
+    --color-accent-3: #ffcc70;   /* subtle warm yellow */
+    --color-accent-4: #e8772e;   /* bold orange for CTA */
 }
+
 
 :root {
     --navbar-height: 88px;

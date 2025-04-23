@@ -3,9 +3,9 @@ import React from "react";
 
 const Section2 = () => {
   return (
-    <div className="bg-beige flex flex-col items-center w-screen h-[var(--screen-height)]">
+    <div className="bg-bg-1 flex flex-col items-center w-screen h-[var(--screen-height)]">
       <div className="flex flex-row items-center justify-center py-20 px-20 gap-20 h-full">
-        <div className="bg-gray-200 py-4 flex-1 flex flex-col h-full items-center justify-center">
+        <div className="bg-ui-3 py-4 flex-1 flex flex-col h-full items-center justify-center rounded-2xl">
           <h1 className="text-4xl font-bold text-left mx-20">
             Transform Your Farming with Advanced AI Technology
           </h1>
@@ -15,15 +15,15 @@ const Section2 = () => {
             land management.
           </p>
           <div className="flex flex-row items-start w-full px-20">
-            <button className="mt-6 bg-gradient-to-l from-orange-2 to-green-4 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+            <button className="mt-6 bg-gradient-to-l from-accent-4 to-accent-2 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
               Get Started
             </button>
-            <button className="mt-6 ml-4 bg-white text-black font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+            <button className="mt-6 ml-4 bg-white text-text-dark font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
               Learn More
             </button>
           </div>
         </div>
-        <div className="relative flex-1 h-full">
+        <div className="relative flex-1 h-full rounded-2xl overflow-hidden">
           <Image
             src="/samplefield.jpg"
             alt="Sample Field"
