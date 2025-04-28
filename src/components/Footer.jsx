@@ -37,12 +37,9 @@ const Footer = () => {
           <p className="text-sm">Phone: +1 (555) 123-4567</p>
           <p className="text-sm">Address: 123 Farm Lane, AgriCity, USA</p>
         </div> */}
-        <div>
-
-        </div>
-        {/* Social Media Links
+        {/* Social Media Links */}
         <div className="flex flex-col items-center md:items-start">
-          <h2 className="text-lg font-bold mb-4">Follow Us</h2>
+          {/* <h2 className="text-lg font-bold mb-4">Follow Us</h2>
           <div className="flex space-x-4">
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="hover:text-accent-4 transition">
               <Facebook className="w-6 h-6" />
@@ -56,8 +53,8 @@ const Footer = () => {
             <a href="mailto:support@agriscan.com" className="hover:text-accent-4 transition">
               <Mail className="w-6 h-6" />
             </a>
-          </div>
-        </div> */}
+          </div> */}
+        </div>
       </div>
 
       {/* Footer Bottom */}
