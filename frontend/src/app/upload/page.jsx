@@ -1,11 +1,23 @@
-export default function Demo() {
-    return (
-        <div className="flex flex-col items-center justify-center h-screen bg-gray-100">
-            <h1 className="text-4xl font-bold mb-4">Demo Page</h1>
-            <p className="text-lg">This is a demo page for Agriscan.</p>
-            <button className="mt-4 bg-gradient-to-l from-accent-2 to-accent-4 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-                Try Agriscan Now
-            </button>
-        </div>
-    )
+import Navbar from "@/components/Navbar";
+import Demophotos from "@/components/Uploadpage/Demophotos";
+import ImageUpload from "@/components/Uploadpage/ImageUpload";
+import React from "react";
+
+export default function UploadPage() {
+  return (
+    <div>
+      <Navbar />
+      <div className="flex flex-col items-center justify-center min-h-screen bg-bg-2 px-6 py-10">
+        <h1 className="text-4xl font-bold mb-6">
+          Upload or Choose a Demo Image
+        </h1>
+        <p className="text-lg text-center mb-10">
+          Upload your own image for analysis or select one of our demo images to
+          see how Agriscan works.
+        </p>
+        <ImageUpload />
+        <Demophotos />
+      </div>
+    </div>
+  );
 }
