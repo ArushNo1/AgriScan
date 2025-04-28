@@ -2,11 +2,11 @@
 
 @theme {
     /* Backgrounds */
-    --color-bg-1: #f4f7f0;    /* soft off-white */
-    --color-bg-2: #e1eadd;    /* pale green-gray */
-    --color-bg-3: #fef6e4;    /* warm cream */
-    --color-bg-4: #f4fcef;    /* soft blue */
-
+    --color-bg-1: #eef4e9;    /* soft greenish-white */
+    --color-bg-2: #d8e8d0;    /* light green-gray */
+    --color-bg-3: #fef3d4;    /* warm pastel yellow */
+    --color-bg-4: #e4f7d8;    /* vibrant light green */
+    
     /* Text */
     --color-text-dark: #2e2e2e;
     --color-text-light: #7a7a7a;

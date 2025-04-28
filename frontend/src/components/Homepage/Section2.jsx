@@ -1,3 +1,4 @@
+import Link from "next/link";
 import Image from "next/image";
 import React from "react";
 
@@ -15,21 +16,30 @@ const Section2 = () => {
             land management.
           </p>
           <div className="flex flex-row items-start w-full px-20">
-            <button className="mt-6 bg-gradient-to-l from-accent-4 to-accent-2 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-              Get Started
-            </button>
-            <button className="mt-6 ml-4 bg-white text-text-dark font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-              Learn More
-            </button>
+            <Link href="/upload" passHref>
+              <button className="mt-6 bg-gradient-to-l from-accent-4 to-accent-2 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+                Get Started
+              </button>
+            </Link>
+            <Link href="/features" passHref>
+              <button className="mt-6 ml-4 bg-white text-text-dark font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+                Learn More
+              </button>
+            </Link>
           </div>
         </div>
-        <div className="relative flex-1 h-full rounded-2xl overflow-hidden">
-          <Image
-            src="/samplefield.jpg"
-            alt="Sample Field"
-            fill
-            className="object-cover"
-          />
+        <div className="relative flex-1 h-full rounded-2xl overflow-hidden flex flex-col border-4 border-ui-2">
+          <div className="relative flex-1">
+            <Image
+              src="/demoimage.jpg"
+              alt="Sample Field"
+              fill
+              className="object-cover"
+            />
+          </div>
+          <p className="text-center text-sm text-text-light bg-white py-2">
+            This image is a sample field suffering from drydown.
+          </p>
         </div>
       </div>
     </div>

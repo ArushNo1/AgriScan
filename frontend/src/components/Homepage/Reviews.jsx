@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
 import { Star, ChevronLeft, ChevronRight } from "lucide-react";
+import Link from "next/link";
 
 const reviews = [
   {
@@ -33,7 +34,7 @@ const reviews = [
   },
 ];
 
-const Section5 = () => {
+const Reviews = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {
@@ -108,15 +109,19 @@ const Section5 = () => {
 
       {/* Call-to-Action Buttons */}
       <div className="flex flex-row items-center justify-center w-full py-10">
-        <button className="bg-gradient-to-l from-accent-2 to-accent-4 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-          Try Agriscan Now
-        </button>
-        <button className="ml-4 bg-white text-black font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-          Learn More
-        </button>
+        <Link href="/upload" passHref>
+          <button className="bg-gradient-to-l from-accent-2 to-accent-4 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+            Try Agriscan Now
+          </button>
+        </Link>
+        <Link href="/features" passHref>
+          <button className="ml-4 bg-white text-black font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+            Learn More
+          </button>
+        </Link>
       </div>
     </div>
   );
 };
 
-export default Section5;
+export default Reviews;
