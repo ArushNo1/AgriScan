@@ -1,9 +1,11 @@
+import Footer from "@/components/Footer";
 import Hero from "@/components/Homepage/Hero";
 import Section2 from "@/components/Homepage/Section2";
 import Section3 from "@/components/Homepage/Section3";
 import Section4 from "@/components/Homepage/Section4";  
-import Section5 from "@/components/Homepage/Section5";
+import Reviews from "@/components/Homepage/Reviews";
 import Navbar from "@/components/Navbar";
+import Newsletter from "@/components/Homepage/Newsletter";
 
 export default function Home() {
   return (
@@ -13,7 +15,9 @@ export default function Home() {
       <Section2 />
       <Section3 />
       <Section4 />
-      <Section5 />
+      {/* <Reviews /> */}
+      <Newsletter />
+      <Footer />
     </div>
   );
 }

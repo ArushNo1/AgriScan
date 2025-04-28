@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 const Section2 = () => {
@@ -10,12 +11,16 @@ const Section2 = () => {
         </h1>
         <div className="py-4 flex-1 flex flex-col h-full items-center justify-center rounded-2xl">
           <div className="flex flex-row items-start w-full px-20">
-            <button className="bg-gradient-to-l from-accent-4 to-accent-2 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-              Try it out
-            </button>
-            <button className="ml-4 bg-white text-text-dark font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-              Learn how it works
-            </button>
+            <Link href="/upload" passHref>
+              <button className="bg-gradient-to-l from-accent-4 to-accent-2 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+                Try it out
+              </button>
+            </Link>
+            <Link href="/features" passHref>
+              <button className="ml-4 bg-white text-text-dark font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+                Learn how it works
+              </button>
+            </Link>
           </div>
         </div>
       </div>

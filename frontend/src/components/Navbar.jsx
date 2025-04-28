@@ -14,21 +14,20 @@ const Navbar = () => {
         {/* Center: Navigation Links */}
         <div className="absolute left-1/2 transform -translate-x-1/2 flex space-x-6">
           <Link
-            href="/"
+            href="/dashboard"
             className="text-white font-bold hover:text-accent-1 py-4 px-3 transition-all duration-300 ease-in"
           >
             Dashboard
           </Link>
           <Link
-            href="/"
+            href="/mission"
             className="text-white font-bold hover:text-accent-1 py-4 px-3 transition-all duration-300 ease-in"
           >
             Our Mission
           </Link>
         </div>
 
-        {/* Right: Button */}
-        <Link href="/demo" passHref>
+        <Link href="/upload" passHref>
           <button className="transition-all duration-300 ease-in-out bg-accent-1 font-bold text-white hover:bg-accent-2 hover:scale-105 py-2 px-4 rounded-full mr-0">
             Try it out
           </button>
