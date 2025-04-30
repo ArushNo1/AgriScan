@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
+import { FaLink, FaCheck, FaEye, FaLock  } from "react-icons/fa";
 
 const MissionContent = () => {
   return (
@@ -87,26 +88,7 @@ const Privacy = () => {
           }}
         >
           <div className="w-16 h-16 bg-accent-2 text-white flex items-center justify-center rounded-full mb-4">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="h-8 w-8"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M12 11c0-1.657-1.343-3-3-3s-3 1.343-3 3 1.343 3 3 3 3-1.343 3-3z"
-              />
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M17 11c0-1.657-1.343-3-3-3s-3 1.343-3 3 1.343 3 3 3 3-1.343 3-3z"
-              />
-            </svg>
+            <FaLink className="h-8 w-8" />
           </div>
           <h2 className="text-xl font-bold text-accent-2 mb-2">
             Data Security
@@ -127,20 +109,7 @@ const Privacy = () => {
           }}
         >
           <div className="w-16 h-16 bg-accent-4 text-white flex items-center justify-center rounded-full mb-4">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="h-8 w-8"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M5 13l4 4L19 7"
-              />
-            </svg>
+            <FaLock className="h-8 w-8" />
           </div>
           <h2 className="text-xl font-bold text-accent-4 mb-2">
             User Control
@@ -160,26 +129,7 @@ const Privacy = () => {
           }}
         >
           <div className="w-16 h-16 bg-accent-3 text-white flex items-center justify-center rounded-full mb-4">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="h-8 w-8"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M12 8c-1.657 0-3 1.343-3 3s1.343 3 3 3 3-1.343 3-3-1.343-3-3-3z"
-              />
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2z"
-              />
-            </svg>
+            <FaEye className="h-8 w-8" />
           </div>
           <h2 className="text-xl font-bold text-accent-3 mb-2">
             Transparency
@@ -199,26 +149,7 @@ const Privacy = () => {
           }}
         >
           <div className="w-16 h-16 bg-accent-1 text-white flex items-center justify-center rounded-full mb-4">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="h-8 w-8"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M9 12l2 2 4-4"
-              />
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2z"
-              />
-            </svg>
+            <FaCheck className="h-8 w-8" />
           </div>
           <h2 className="text-xl font-bold text-accent-1 mb-2">
             Commitment

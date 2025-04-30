@@ -5,9 +5,9 @@ import Link from "next/link";
 
 const Footer = () => {
   const router = useRouter();
-  const [isLoggedIn, setIsLoggedIn] = useState(false); // Local state for login status
+  const [isLoggedIn, setIsLoggedIn] = useState(false); 
 
-  // Check login status on the client side
+  
   useEffect(() => {
     if (typeof window !== "undefined") {
       const loggedIn = localStorage.getItem("isLoggedIn") === "true";
@@ -19,7 +19,7 @@ const Footer = () => {
     if (typeof window !== "undefined") {
       localStorage.removeItem("isLoggedIn");
     }
-    setIsLoggedIn(false); // Update local state
+    setIsLoggedIn(false); 
     router.push("/");
   };
 
