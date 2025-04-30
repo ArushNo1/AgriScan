@@ -23,19 +23,19 @@ const LoginPage = () => {
     setIsLoading(true);
     setError("");
 
-    // Simulate password validation with an environment variable
-    const validPassword = process.env.NEXT_PUBLIC_APP_PASSWORD; // Replace with your environment variable
+    
+    const validPassword = process.env.NEXT_PUBLIC_APP_PASSWORD; 
     if (password === validPassword) {
       setTimeout(() => {
         setIsLoading(false);
-        localStorage.setItem("isLoggedIn", "true"); // Save login state
+        localStorage.setItem("isLoggedIn", "true"); 
         router.push("/dashboard");
-      }, 1000); // Simulate loading delay
+      }, 200); 
     } else {
       setTimeout(() => {
         setIsLoading(false);
         setError("Invalid username or password. Please try again.");
-      }, 1000); // Simulate loading delay
+      }, 1000); 
     }
   };
 

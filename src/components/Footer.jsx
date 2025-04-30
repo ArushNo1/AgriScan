@@ -1,15 +1,28 @@
 "use client";
-import React from "react";
+import React, { useState, useEffect } from "react";
 import { useRouter } from "next/navigation";
-
 import Link from "next/link";
 
 const Footer = () => {
   const router = useRouter();
+  const [isLoggedIn, setIsLoggedIn] = useState(false); // Local state for login status
+
+  // Check login status on the client side
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      const loggedIn = localStorage.getItem("isLoggedIn") === "true";
+      setIsLoggedIn(loggedIn);
+    }
+  }, []);
+
   const handleLogout = () => {
-    localStorage.removeItem("isLoggedIn");
+    if (typeof window !== "undefined") {
+      localStorage.removeItem("isLoggedIn");
+    }
+    setIsLoggedIn(false); // Update local state
     router.push("/");
   };
+
   return (
     <footer className="bg-ui-3 text-text-dark py-6 px-6 md:px-20">
       <div className="flex flex-col md:flex-row justify-between items-center md:items-start gap-8">
@@ -22,6 +35,7 @@ const Footer = () => {
           </p>
         </div>
 
+        {/* Quick Links */}
         <div className="flex flex-col items-center md:items-start">
           <h2 className="text-lg font-bold mb-4">Quick Links</h2>
           <ul className="space-y-2">
@@ -38,13 +52,23 @@ const Footer = () => {
           </ul>
         </div>
 
+        {/* Login/Logout Button */}
         <div className="flex flex-col items-center md:items-start">
-          <button
-            onClick={handleLogout}
-            className="bg-red-500 opacity-80 text-white font-bold py-2 px-4 rounded-lg hover:bg-red-600 transition duration-300"
-          >
-            Log Out
-          </button>
+          {isLoggedIn ? (
+            <button
+              onClick={handleLogout}
+              className="bg-red-500 opacity-80 text-white font-bold py-2 px-4 rounded-lg hover:bg-red-600 transition duration-300"
+            >
+              Log Out
+            </button>
+          ) : (
+            <Link
+              href="/login"
+              className="bg-accent-2 text-white font-bold py-2 px-4 rounded-lg hover:scale-105 transition duration-300"
+            >
+              Log In
+            </Link>
+          )}
         </div>
       </div>
 
