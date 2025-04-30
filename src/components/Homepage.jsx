@@ -5,7 +5,7 @@ import React, { useState } from "react";
 import { Box, Upload, BarChart } from "lucide-react";
 import { motion } from "framer-motion";
 
-// Hero Section
+
 const Hero = () => {
   return (
     <motion.div
@@ -80,7 +80,7 @@ const Hero = () => {
   );
 };
 
-// Section 2
+
 const Section2 = () => {
   return (
     <motion.div
@@ -210,7 +210,7 @@ const Newsletter = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    setSubscribed(true); // Show the confirmation message
+    setSubscribed(true); 
   };
 
   return (

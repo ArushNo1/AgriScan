@@ -24,23 +24,6 @@ export default function Dashboard() {
     "Apply nitrogen-based fertilizer to Zone 5.",
     "Inspect Zone 2 for potential pest activity.",
   ];
-  const issuesOverTimeData = {
-    labels: ["Week 1", "Week 2", "Week 3", "Week 4"],
-    datasets: [
-      {
-        label: "Water Stress",
-        data: [30, 25, 20, 15],
-        borderColor: "rgba(255, 99, 132, 1)",
-        backgroundColor: "rgba(255, 99, 132, 0.2)",
-      },
-      {
-        label: "Nutrient Deficiency",
-        data: [10, 15, 20, 25],
-        borderColor: "rgba(54, 162, 235, 1)",
-        backgroundColor: "rgba(54, 162, 235, 0.2)",
-      },
-    ],
-  };
 
   const imagesUploaded = 3;
   const requiredImages = 5;
