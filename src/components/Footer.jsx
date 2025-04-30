@@ -38,14 +38,6 @@ const Footer = () => {
           </ul>
         </div>
 
-        {/* Contact Information
-        <div className="flex flex-col items-center md:items-start">
-          <h2 className="text-lg font-bold mb-4">Contact Us</h2>
-          <p className="text-sm">Email: support@agriscan.com</p>
-          <p className="text-sm">Phone: +1 (555) 123-4567</p>
-          <p className="text-sm">Address: 123 Farm Lane, AgriCity, USA</p>
-        </div> */}
-        {/* Social Media Links */}
         <div className="flex flex-col items-center md:items-start">
           <button
             onClick={handleLogout}
@@ -56,7 +48,6 @@ const Footer = () => {
         </div>
       </div>
 
-      {/* Footer Bottom */}
       <div className="mt-10 text-center text-sm text-text-dark">
         © {new Date().getFullYear()} Agriscan. All rights reserved.
       </div>
