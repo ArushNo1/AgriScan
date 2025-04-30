@@ -12,7 +12,7 @@ const demoImages = [
 const ImageUpload = () => {
   const [selectedImage, setSelectedImage] = useState(null);
   const [imageSource, setImageSource] = useState(null);
-  const [isLoading, setIsLoading] = useState(false); // Loading state
+  const [isLoading, setIsLoading] = useState(false); 
 
   const handleImageUpload = async (e) => {
     const file = e.target.files[0];
@@ -20,7 +20,7 @@ const ImageUpload = () => {
       const imageUrl = URL.createObjectURL(file);
       setSelectedImage(imageUrl);
       setImageSource("uploaded");
-      setIsLoading(true); // Start loading
+      setIsLoading(true); 
 
       try {
         const response = await uploadImageToBackend(file);
