@@ -14,7 +14,7 @@ const Navbar = () => {
         {/* Center: Navigation Links */}
         <div className="absolute left-1/2 transform -translate-x-1/2 flex space-x-6">
           <Link
-            href="/dashboard"
+            href="/login"
             className="text-white font-bold hover:text-accent-1 py-4 px-3 transition-all duration-300 ease-in"
           >
             Dashboard
