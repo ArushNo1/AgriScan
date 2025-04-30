@@ -1,5 +1,5 @@
+import ImageUpload from "@/components/ImageUpload";
 import Navbar from "@/components/Navbar";
-import ImageUpload from "@/components/Uploadpage/ImageUpload";
 import React from "react";
 
 export default function UploadPage() {

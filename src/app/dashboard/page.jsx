@@ -8,7 +8,7 @@ import { Chart as ChartJS, CategoryScale, LinearScale, PointElement, LineElement
 ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, Title, Tooltip, Legend);
 
 export default function Dashboard() {
-  const userName = "John Doe"; // Replace with dynamic user data if needed
+  const userName = "Arush Bodla"; 
   const fieldStats = {
     watered: 85,
     healthy: 72,
@@ -42,13 +42,13 @@ export default function Dashboard() {
     ],
   };
 
-  const imagesUploaded = 2;
+  const imagesUploaded = 3;
   const requiredImages = 5;
 
   return (
     <div>
       <Navbar />
-      <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100 px-20 py-10">
+      <div className="flex flex-col items-center justify-center min-h-screen bg-bg-1 px-20 py-10">
         {/* Header */}
         <motion.h1
           className="text-4xl font-bold mb-4"
