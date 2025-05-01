@@ -17,21 +17,22 @@ const ImageUpload = () => {
   const handleImageUpload = async (e) => {
     const file = e.target.files[0];
     if (file) {
-      const imageUrl = URL.createObjectURL(file);
-      setSelectedImage(imageUrl);
-      setImageSource("uploaded");
-      setIsLoading(true); 
+        const imageUrl = URL.createObjectURL(file);
+        setSelectedImage(imageUrl);
+        setImageSource("uploaded");
+        setIsLoading(true);
 
-      try {
-        const response = await uploadImageToBackend(file);
-        console.log("File uploaded:", response);
-      } catch (error) {
-        console.error("Error uploading file:", error);
-      } finally {
-        setTimeout(() => setIsLoading(false), 1000); 
-      }
+        try {
+            const response = await uploadImageToBackend(file);
+            console.log("Analysis result:", response);
+            alert(`Predicted Class: ${response.predicted_class}`); // Display the result
+        } catch (error) {
+            console.error("Error uploading file:", error);
+        } finally {
+            setTimeout(() => setIsLoading(false), 1000);
+        }
     }
-  };
+};
 
   const handleDemoSelect = async (imageUrl) => {
     try {
