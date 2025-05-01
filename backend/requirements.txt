@@ -4,3 +4,4 @@ pillow
 python-multipart
 torch 
 torchvision
+segmentation-models-pytorch
