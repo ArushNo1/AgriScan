@@ -25,6 +25,12 @@ const Navbar = () => {
           >
             Our Mission
           </Link>
+          <Link
+            href="/features"
+            className="text-white font-bold hover:text-accent-1 py-4 px-3 transition-all duration-300 ease-in"
+          >
+            How it works
+          </Link>
         </div>
 
         <Link href="/upload" passHref>
