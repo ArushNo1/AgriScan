@@ -3,6 +3,7 @@ import { FaReact, FaGitAlt, FaFlask, FaUpload } from "react-icons/fa";
 import { SiNextdotjs, SiVercel, SiPytorch } from "react-icons/si";
 import { IoIosTimer } from "react-icons/io";
 import { VscVscode } from "react-icons/vsc";
+import Link from "next/link";
 
 const Featurepage = () => {
   return (
@@ -70,13 +71,15 @@ const Featurepage = () => {
         React and Next.js, ensuring a seamless and responsive user experience,
         and is hosted on Vercel for unparalleled speed and reliability.
       </p>
-      <button className="mt-8 bg-gradient-to-l from-accent-2 to-accent-4 text-white font-bold py-3 px-8 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-        Try Agriscan Now
-      </button>
+      <Link href="/upload" passHref>
+        <button className="mt-8 bg-gradient-to-l from-accent-2 to-accent-4 text-white font-bold py-3 px-8 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+          Try Agriscan Now
+        </button>
+      </Link>
       <p className="text-lg text-center max-w-3xl mt-10 text-gray-700">
         Built with:
       </p>
-      
+
       <div className="flex flex-wrap justify-center items-center gap-6 mt-4">
         <div className="flex flex-col items-center">
           <FaReact className="text-blue-500 w-12 h-12" />

@@ -1,5 +1,6 @@
 "use client";
 import { uploadImageToBackend } from "@/utils/uploadImage";
+import { useRouter } from "next/navigation";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 
@@ -12,7 +13,8 @@ const demoImages = [
 const ImageUpload = () => {
   const [selectedImage, setSelectedImage] = useState(null);
   const [imageSource, setImageSource] = useState(null);
-  const [isLoading, setIsLoading] = useState(false); 
+  const [isLoading, setIsLoading] = useState(false);
+  const router = useRouter();
 
   const handleImageUpload = async (e) => {
     const file = e.target.files[0];
@@ -20,15 +22,22 @@ const ImageUpload = () => {
       const imageUrl = URL.createObjectURL(file);
       setSelectedImage(imageUrl);
       setImageSource("uploaded");
-      setIsLoading(true); 
+      setIsLoading(true);
 
       try {
         const response = await uploadImageToBackend(file);
-        console.log("File uploaded:", response);
+        console.log("Analysis result:", response);
+
+        // Redirect to the results page with the analysis result
+        router.push(
+          `/results?top_issue=${encodeURIComponent(response.top_issue)}&probabilities=${encodeURIComponent(
+            JSON.stringify(response.probabilities)
+          )}`
+        );
       } catch (error) {
         console.error("Error uploading file:", error);
       } finally {
-        setTimeout(() => setIsLoading(false), 1000); 
+        setIsLoading(false);
       }
     }
   };

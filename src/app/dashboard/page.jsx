@@ -1,14 +1,11 @@
 "use client";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import { Line } from "react-chartjs-2";
 import { motion } from "framer-motion";
-import { Chart as ChartJS, CategoryScale, LinearScale, PointElement, LineElement, Title, Tooltip, Legend } from "chart.js";
-
-ChartJS.register(CategoryScale, LinearScale, PointElement, LineElement, Title, Tooltip, Legend);
+import Link from "next/link";
 
 export default function Dashboard() {
-  const userName = "Arush Bodla"; 
+  const userName = "Arush Bodla";
   const fieldStats = {
     watered: 85,
     healthy: 72,
@@ -137,17 +134,22 @@ export default function Dashboard() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.5, duration: 0.5 }}
         >
-          <h2 className="text-2xl font-bold mb-4 text-accent-2">Insights Over Time</h2>
+          <h2 className="text-2xl font-bold mb-4 text-accent-2">
+            Insights Over Time
+          </h2>
           {imagesUploaded >= requiredImages ? (
             <Line data={issuesOverTimeData} />
           ) : (
             <div className="text-center text-gray-600">
               <p className="mb-4">
-                Upload {requiredImages - imagesUploaded} more images to unlock this feature.
+                Upload {requiredImages - imagesUploaded} more images to unlock
+                this feature.
               </p>
-              <button className="bg-gradient-to-l from-accent-2 to-accent-4 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
-                Upload Images
-              </button>
+              <Link href="/upload" passHref>
+                <button className="bg-gradient-to-l from-accent-2 to-accent-4 text-white font-bold py-2 px-6 rounded-full hover:scale-105 transition duration-300 ease-in-out">
+                  Upload Images
+                </button>
+              </Link>
             </div>
           )}
         </motion.div>

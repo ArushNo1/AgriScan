@@ -1,37 +1,36 @@
-import sharp from "sharp";
-
 export async function POST(request) {
-    try {
+  try {
       const formData = await request.formData();
       const file = formData.get("image");
-  
-      if (!file) {
-        return new Response(
-          JSON.stringify({ message: "No file uploaded" }),
-          { status: 400, headers: { "Content-Type": "application/json" } }
-        );
-      }
-  
-      console.log("Received file:", file.name, file.size, file.type);
-  
-      const arrayBuffer = await file.arrayBuffer();
-      const inputBuffer = Buffer.from(arrayBuffer);
-      console.log("File Buffer:", inputBuffer);
-      const pngBuffer = sharp(inputBuffer).png().toBuffer();
-      
 
-      //!TODO: Finish the API and send the image over to keras model
-  
+      if (!file) {
+          return new Response(
+              JSON.stringify({ message: "No file uploaded" }),
+              { status: 400, headers: { "Content-Type": "application/json" } }
+          );
+      }
+
+      // Forward the request to the FastAPI backend
+      const backendResponse = await fetch("http://172.29.53.168:8000/analyze", {
+          method: "POST",
+          body: formData,
+      });
+
+      const contentType = backendResponse.headers.get("content-type");
+      if (!backendResponse.ok || !contentType || !contentType.includes("application/json")) {
+          throw new Error("Invalid response from backend");
+      }
+
+      const data = await backendResponse.json();
+      return new Response(JSON.stringify(data), {
+          status: 200,
+          headers: { "Content-Type": "application/json" },
+      });
+  } catch (error) {
+      console.error("Error forwarding request to backend:", error);
       return new Response(
-        JSON.stringify({ message: "File received" }),
-        { status: 200, headers: { "Content-Type": "application/json" } }
+          JSON.stringify({ message: "Internal Server Error" }),
+          { status: 500, headers: { "Content-Type": "application/json" } }
       );
-    } catch (error) {
-      console.error("Error handling POST /api/analyze:", error.stack);
-      return new Response(
-        JSON.stringify({ message: "Internal Server Error" }),
-        { status: 500, headers: { "Content-Type": "application/json" } }
-      );
-    }
   }
-  
+}
